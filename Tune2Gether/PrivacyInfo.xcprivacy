@@ -1,0 +1,8 @@
+{
+  "NSPrivacyTracking": false,
+  "NSPrivacyCollectedDataTypes": [],
+  "NSPrivacyAccessedAPITypes": [
+    { "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPIBluetooth", "NSPrivacyAccessedAPITypeReasons": ["BLT1"] },
+    { "NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPINetwork", "NSPrivacyAccessedAPITypeReasons": ["NW1"] }
+  ]
+}

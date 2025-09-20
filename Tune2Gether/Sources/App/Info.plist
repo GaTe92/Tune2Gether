@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<dict>
+		<key>CFBundleDisplayName</key>
+		<string>Tune2Gether</string>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleURLName</key>
+				<string>tune2gether</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>tune2gether</string>
+				</array>
+			</dict>
+		</array>
+		<key>NSBluetoothAlwaysUsageDescription</key>
+		<string>Used to detect nearby devices for proximity features.</string>
+		<key>NSLocationWhenInUseUsageDescription</key>
+		<string>Used to estimate device heading when estimating proximity.</string>
+		<key>NSMotionUsageDescription</key>
+		<string>Used to improve proximity estimation using device motion.</string>
+	</dict>
+</dict>
+</plist>
